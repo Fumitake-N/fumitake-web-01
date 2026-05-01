@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap">
+    <link rel="stylesheet" href="design.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新美文健トップ</title>
+</head>
+<body>
+    <header class="container">
+        <a href="index.html">
+            <img src="img/logo_01.jpg" alt="新美文健" class="logo">
+        </a>
+        <nav class="menu">
+            <a href="index.html">トップ</a>
+            <a href="about.html">新美文健について知る</a>
+            <a href="join.html">あなたも文健</a>
+            <a href="play.html">文健とあそぼう</a>
+        </nav>
+    </header>
+    <div class="main-visual">
+            <img id="slide" src="img/main1.jpg" alt="活動例">
+    </div>
+    <main class="container">
+        <h1>私たちといっしょに新美文健について学びませんか</h1>
+        <p>新美文健は情報とテクノロジーのあふれた現代に新たな変革をもたらす、唯一のZ世代ヒューマンです。
+            大切なお子様の成長をサポートし、厳しい日本のコンスティテューションに対応した幅広いサービスを提供いたします。
+        </p>
+        <div class="kokuban-container">
+           <img src="img/kokuban.png" class="kokuban">
+           <div class="kokuban-text">一週間で学べる新美文健</div>
+           <div class="kokuban-subtext">PDF資料はこちらから</div>
+            <a href="siryo.pdf" download class="kokuban-link">
+                <img src="img/kokuban-link.png" alt="PDFダウンロード" class="pdf-download">
+           </a>
+           <img src="img/kokuban-man.png" class="kokuban-man"> 
+           <img src="img/kokuban-man-2.png" class="kokuban-man-2">
+        </div>
+    </main>
+    <footer class="container">
+        <div class="menu-link">
+            <nav class="sns">
+                <p class="FOLLOW">FOLLOW ME!</p>
+                <a href="https://www.instagram.com/i_am_fumitake/" target="_blank" rel="noopener noreferrer" class="instagram-link-a">
+                     <img src="img/instagram_glyph_white.png" alt="Instagram" class="instagram-link">
+                     <img src="img/instagram_glyph_gradient.png" alt="Instagram" class="instagram-link-hover">
+                </a>
+            </nav>    
+            <nav class="footer-menu">
+                <a href="index.html">・トップページ</a>
+                <a href="about.html">・新美文健について知る</a>
+                <a href="join.html">・あなたも文健</a>
+                <a href="play.html">・文健とあそぼう</a>
+                <a href="event.html">・イベント情報</a>
+            </nav>  
+        </div>
+        <nav class="contact">
+            <a href="contact.html">お問い合わせ</a>
+            <a href="privacy.html">プライバシーポリシー</a>
+            <a href="map.html">サイトマップ</a>
+        </nav>
+        <div class="copyright">
+            <a href="index.html">
+               <img src="img/logo_02.jpg" alt="新美文健" class="logo_02">
+            </a>
+            <p>©2026 Niimi Fumitake</p>
+        </div>    
+    </footer>
+    <script>
+        const images = ["img/main1.jpg", "img/main2.jpg", "img/main3.jpg"];
+        let current = 0;
+        const slide = document.getElementById("slide");
+
+        setInterval(() => {
+            current = (current + 1) % images.length;
+            slide.src = images[current];
+        }, 3000);
+    </script>
+ </body>

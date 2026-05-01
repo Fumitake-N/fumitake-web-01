@@ -1,0 +1,265 @@
+@charset "UTF-8";
+html body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: min(100% -32px, 1000px);
+    margin: 0 auto;
+}
+body header {
+    display: flex;
+    padding: 30px 0px 30px;
+    justify-content: space-between;
+}
+.logo{
+    width: 170px;
+    height: 90px;
+    padding-left: 15vw;
+    padding-bottom: 0%;
+}
+.menu {
+    display: flex;
+    gap: 30px;
+    padding-right: 15vw;
+    padding-top: 3%;
+}
+.menu a{    
+    font-size: 150%;
+    color: black;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    display: inline-block;
+    position: relative;
+}
+.menu a::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -30%;
+    width: 0;
+    height: 3px;
+    background-color: black;
+    transition: all 0.2s ease;
+    transform: translateX(-50%);
+}
+.menu a:hover::after {
+    width: 100%;
+}
+.main-visual {
+    width: 100%;
+    margin: 0px;
+}
+.main-visual img {
+    width: 100%;
+    height: auto;
+}
+body main{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: block;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+main h1{
+    font-size: 200%;
+    font-weight: 1000;
+    color: black;
+    text-decoration: none;
+    white-space: nowrap;
+    text-align: center;
+    margin-top: 10%;
+}
+main p{
+    font-size: 120%;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+}
+.kokuban-container{
+    position: relative;
+    display: flex;
+    background-color: gray;
+    width: 70vw;
+    height: auto;
+}
+.kokuban{
+    width: 80%;
+    height: auto;
+    position: absolute;
+    left: 12%;
+}
+.kokuban-text{
+    font-size: 300%;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    left: 28%;
+    top: 195px;
+    position: absolute;
+}
+.kokuban-man{
+    width: 80%;
+    height: auto;
+    position: absolute;
+    left: 12%;
+    opacity: 1;
+}
+.kokuban-man-2{
+    width: 80%;
+    height: auto;
+    position: absolute;
+    left: 12%;
+    opacity: 0;
+}
+.kokuban-link{
+    width: 310px;
+    height: auto;
+    position: absolute;
+    right: 220px;
+    top: 360px;
+    z-index: 10;
+    display: block;
+    transform: rotate(-8deg);
+}
+.kokuban-link:hover ~ .kokuban-man{
+    opacity: 0;
+}
+.kokuban-link:hover ~ .kokuban-man-2{
+    opacity: 1;
+}
+.kokuban-subtext{
+    font-size: 180%;
+    font-weight: 600;
+    font-family: "Yomogi", sans-serif;
+    color: yellow;
+    text-decoration: none;
+    white-space: nowrap;
+    left: 27.5%;
+    top: 355px;
+    position: absolute;
+}
+.pdf-download {
+    width: 310px;
+    height: auto;
+    opacity: 0;
+    display: block;
+}
+footer{
+    margin-top: 40%;
+    background-color: #c7002b;
+    font-family: 'Zen Maru Gothic', sans-serif;
+}
+.menu-link {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15%;
+    padding-right: 20%;
+    padding-top: 2%;
+}
+.FOLLOW{
+    font-size: 150%;
+    font-weight: 1000;
+    color: white;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    text-align: center;
+    padding-left: 90%;
+    margin-bottom: 0;
+}
+.instagram-link {
+    width: 100px;
+    height: auto;
+    padding: 20px;
+    opacity: 1;
+    position: absolute;
+}
+.instagram-link-hover {
+    width: 100px;
+    height: auto;
+    padding: 15px;
+    border-radius: 30px;
+    opacity: 0;
+    position: absolute;
+}
+.instagram-link:hover {
+    opacity: 0;
+    background-color: transparent;
+    transition: all 0.1s ease;
+}
+.instagram-link-hover:hover {
+    opacity: 1;
+    background-color: white;
+    transition: all 0.1s ease;
+}
+.sns{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+}
+.footer-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 2%;
+}
+.footer-menu a{
+    font-size: 140%;
+    color: white;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+}
+.footer-menu a::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10%;
+    width: 0;
+    height: 1px;
+    background-color: white;
+    transition: all 0.1s ease;
+    transform: translateX(-50%);
+}
+.footer-menu a:hover::after {
+    width: 90%;
+}
+.contact a{
+    font-size: 100%;
+    color: white;
+    white-space: nowrap;
+}
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 100px;
+    margin-top: 5%;
+    margin-bottom: 0.5%;
+    gap : 40px;
+    background-color: #F16682;
+}
+.copyright p{
+    font-size: 100%;
+    color: white;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    display: inline-block;
+}
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 12%;
+}
+.logo_02 {
+    width: 20%;
+    height: auto;
+}
